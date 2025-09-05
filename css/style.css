@@ -1,0 +1,51 @@
+/* header*/
+.header{
+   
+    background: white;
+    position: fixed;
+    width: 100%;
+    z-index: 2;
+}
+.header h1 img{
+    width: 165px;
+}
+.header .wrap{
+    /* background: skyblue; */
+    display: flex;
+    justify-content: space-between;
+    height: 76px;
+    align-items: center;
+}
+
+.header .menuWrap ul{
+    display: flex;
+    gap: 100px;
+}
+
+/* visual */
+.visual{
+    background-color: skyblue;
+    height: 100vh;
+    min-height: 700px;
+    background-image:url(../img/img01_01.png) ;
+    background-repeat: no-repeat;
+    background-position: center ;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    color: white;
+
+}
+.visual .sub{
+    margin-top: 14px;
+    margin-left: 0;
+}
+.cont01{
+    height: 300px;
+}
+
+
+/* content */
+
+
+/* footer */
